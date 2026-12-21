@@ -566,29 +566,6 @@ python warcsift.py --dry-run --cloud --tld de --term example.invalid
 
 The tests cover SQL/TLD selection, streaming candidate handling, mocked S3 cleanup and range operations, report escaping, quota downscaling, gzip checkpoints, budget-derived deadlines, coverage checks, Spot launch parameters and cancellation accounting. If warcio is not installed, the synthetic WARC parser test is skipped. The packaged release passed the full offline suite with Python 3.12, Boto3 1.45.5 and warcio 1.8.2, including a synthetic gzip WARC response. No live AWS resources were created during release testing. An offline test is not a substitute for a small, authorised live AWS test with your own profile.
 
-### Repository layout
-
-```
-warcsift/
-├── README.md         # This guide
-├── warcsift.py       # Controller and embedded EC2 worker
-├── requirements.txt # Python dependencies
-└── .gitignore       # Excludes local environment and hunt artifacts
-```
-
-To publish in a repository you own:
-
-```bash
-git init
-git add README.md warcsift.py requirements.txt .gitignore
-git diff --cached
-git commit -m "Initial WarcSift release"
-git branch -M main
-git remote add origin "YOUR_REPOSITORY_URL" # replace with your repository URL
-git push -u origin main
-```
-
-Choose a suitable license before making the repository public; no particular license is asserted by this draft package. Review the name for conflicts before publishing to package registries or distributing under a trademark.
 
 ## References
 

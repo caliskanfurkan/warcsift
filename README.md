@@ -1,8 +1,8 @@
-# WarcSift
+# InternetScanner
 
 **Find mentions across the archived web. Spin up a temporary AWS worker cluster, sift Common Crawl's HTML, take the evidence home, and tear the cluster down.**
 
-WarcSift is a single-file Python CLI for searching a literal domain, URL fragment, identifier, or arbitrary text in archived HTTP response bodies. It combines the Common Crawl columnar URL index, Amazon Athena, S3 byte-range reads, and ephemeral EC2 Spot workers. Results are written to an offline HTML report, CSV, and JSON Lines files.
+InternetScanner is a single-file Python CLI for searching a literal domain, URL fragment, identifier, or arbitrary text in archived HTTP response bodies. It combines the Common Crawl columnar URL index, Amazon Athena, S3 byte-range reads, and ephemeral EC2 Spot workers. Results are written to an offline HTML report, CSV, and JSON Lines files.
 
 The tool is designed for **scoped threat hunting, OSINT, incident response, web research, and historical reference discovery**. It does not contact the websites in the search results.
 
